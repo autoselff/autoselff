@@ -1,5 +1,12 @@
 const POSTS = [
     {
+        date: "2026-11-25",
+        content: "Terry is a puzzle RPG game, and I'm building it with my own game engine written in C++. I just uploaded the reveal video, so feel free to check it out. More info soon!",
+        link: "https://youtu.be/bSM_M8fggaE",
+        linkText: "Watch on YouTube",
+        tags: ["announcement", "gamedev", "terry"]
+    },
+    {
         date: "2026-08-22",
         content: "ANTA3 Demo is finally out and playable on Steam. Feel free to download it, try building some houses for the penguins, and let me know what you think. Wishlist the full game if you enjoy it!",
         link: "https://store.steampowered.com/app/4998680/ANTA3_Demo/",
